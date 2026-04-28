@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>British English Spelling — aHUS / Medical Writing Reference</title>
+<style>
+  :root {
+    --navy: #0C3547;
+    --teal: #1D9E75;
+    --teal-light: #E1F5EE;
+    --teal-mid: #5DCAA5;
+    --amber: #BA7517;
+    --amber-light: #FAEEDA;
+    --red: #A32D2D;
+    --red-light: #FCEBEB;
+    --gray: #5F5E5A;
+    --gray-light: #F1EFE8;
+    --gray-border: #D3D1C7;
+    --text: #2C2C2A;
+    --text-muted: #5F5E5A;
+    --bg: #FAFAF8;
+    --white: #FFFFFF;
+    --radius: 10px;
+    --radius-sm: 6px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Georgia', serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 2rem 1rem 4rem;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  header {
+    border-left: 4px solid var(--teal);
+    padding-left: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+
+  header p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 0.35rem;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  .search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 2rem;
+  }
+
+  .search-bar input {
+    flex: 1;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    border: 1.5px solid var(--gray-border);
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.15s;
+  }
+
+  .search-bar input:focus { border-color: var(--teal-mid); }
+
+  .search-bar input::placeholder { color: var(--text-muted); }
+
+  .section {
+    margin-bottom: 2rem;
+  }
+
+  .section-title {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.65rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--gray-border);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gray-border);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.88rem;
+  }
+
+  thead tr {
+    background: var(--navy);
+    color: var(--white);
+  }
+
+  thead th {
+    padding: 0.65rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.03em;
+  }
+
+  thead th:first-child { width: 36%; }
+  thead th:nth-child(2) { width: 36%; }
+  thead th:last-child { width: 28%; }
+
+  tbody tr { border-bottom: 1px solid var(--gray-border); transition: background 0.1s; }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: var(--gray-light); }
+
+  tbody td {
+    padding: 0.6rem 1rem;
+    vertical-align: middle;
+  }
+
+  .correct {
+    color: #0F6E56;
+    font-weight: 600;
+  }
+
+  .wrong {
+    color: var(--red);
+    text-decoration: line-through;
+    text-decoration-color: #E24B4A;
+    text-decoration-thickness: 1.5px;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 2px 8px;
+    border-radius: 20px;
+    text-transform: uppercase;
+  }
+
+  .tag-high {
+    background: var(--red-light);
+    color: var(--red);
+  }
+
+  .tag-med {
+    background: var(--amber-light);
+    color: var(--amber);
+  }
+
+  .tag-low {
+    background: var(--teal-light);
+    color: #0F6E56;
+  }
+
+  .hidden { display: none; }
+
+  .tip-box {
+    background: var(--teal-light);
+    border-left: 3px solid var(--teal);
+    border-radius: var(--radius-sm);
+    padding: 0.85rem 1.1rem;
+    margin-bottom: 2rem;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.875rem;
+    color: #085041;
+    line-height: 1.6;
+  }
+
+  .tip-box strong { font-weight: 700; }
+
+  code {
+    font-family: 'Courier New', monospace;
+    background: #EAF3DE;
+    color: #3B6D11;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 0.85em;
+  }
+
+  .count-badge {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+  }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--gray-border);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>British English Spelling Reference<br><span style="color:var(--teal);font-size:1rem;">aHUS &amp; Medical Writing</span></h1>
+    <p>Bookmark this page for quick access during slide review &bull; British English (en-GB) standard</p>
+  </header>
+
+  <div class="tip-box">
+    <strong>Quick Ctrl+F tip:</strong> When reviewing a PowerPoint, search for American roots: <code>hem</code>, <code>ped</code>, <code>ize</code>, <code>ema</code>, <code>emia</code>, <code>eter</code>, <code>center</code>, <code>color</code>. Flag every match for manual review.
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search any word (e.g. haem, anaemia, centre)…" oninput="filterTable()" />
+  </div>
+
+  <div id="noResult" class="hidden" style="font-family:'Helvetica Neue',Arial,sans-serif;font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem;">No matches found.</div>
+
+  <!-- Section 1 -->
+  <div class="section">
+    <div class="section-title">-ae- / -oe- vs. -e- &mdash; highest risk in aHUS context</div>
+    <div class="count-badge" id="count1"></div>
+    <table id="table1">
+      <thead>
+        <tr>
+          <th>British (correct)</th>
+          <th>American (avoid)</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="correct">haemolytic uraemic syndrome</td><td class="wrong">hemolytic uremic syndrome</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">haematology</td><td class="wrong">hematology</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">haemoglobin</td><td class="wrong">hemoglobin</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">haematopoietic</td><td class="wrong">hematopoietic</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">haemodialysis</td><td class="wrong">hemodialysis</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">anaemia</td><td class="wrong">anemia</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">uraemia</td><td class="wrong">uremia</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">oedema</td><td class="wrong">edema</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">paediatric</td><td class="wrong">pediatric</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">aetiology</td><td class="wrong">etiology</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">thrombocytopaenia</td><td class="wrong">thrombocytopenia</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">coagulopaenia</td><td class="wrong">coagulopenia</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">diarrhoea</td><td class="wrong">diarrhea</td><td><span class="tag tag-med">Medium</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section">
+    <div class="section-title">-our vs. -or</div>
+    <div class="count-badge" id="count2"></div>
+    <table id="table2">
+      <thead>
+        <tr>
+          <th>British (correct)</th>
+          <th>American (avoid)</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="correct">tumour</td><td class="wrong">tumor</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">behaviour</td><td class="wrong">behavior</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">favourable / unfavourable</td><td class="wrong">favorable / unfavorable</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">colour</td><td class="wrong">color</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">honour</td><td class="wrong">honor</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">neighbour</td><td class="wrong">neighbor</td><td><span class="tag tag-low">Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section">
+    <div class="section-title">-ise vs. -ize</div>
+    <div class="count-badge" id="count3"></div>
+    <table id="table3">
+      <thead>
+        <tr>
+          <th>British (correct)</th>
+          <th>American (avoid)</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="correct">characterise</td><td class="wrong">characterize</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">recognise</td><td class="wrong">recognize</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">stabilise</td><td class="wrong">stabilize</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">hospitalise</td><td class="wrong">hospitalize</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">analyse</td><td class="wrong">analyze</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">prioritise</td><td class="wrong">prioritize</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">immunise</td><td class="wrong">immunize</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">randomise</td><td class="wrong">randomize</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">categorise</td><td class="wrong">categorize</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">minimise / maximise</td><td class="wrong">minimize / maximize</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">specialise</td><td class="wrong">specialize</td><td><span class="tag tag-low">Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section">
+    <div class="section-title">-re vs. -er &amp; other suffixes</div>
+    <div class="count-badge" id="count4"></div>
+    <table id="table4">
+      <thead>
+        <tr>
+          <th>British (correct)</th>
+          <th>American (avoid)</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="correct">centre</td><td class="wrong">center</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">fibre</td><td class="wrong">fiber</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">litre / millilitre</td><td class="wrong">liter / milliliter</td><td><span class="tag tag-med">Medium</span></td></tr>
+        <tr><td class="correct">theatre</td><td class="wrong">theater</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">licence (noun)</td><td class="wrong">license (noun)</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">practise (verb)</td><td class="wrong">practice (verb)</td><td><span class="tag tag-low">Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="section">
+    <div class="section-title">aHUS-specific terms — always double-check</div>
+    <div class="count-badge" id="count5"></div>
+    <table id="table5">
+      <thead>
+        <tr>
+          <th>British (correct)</th>
+          <th>Notes</th>
+          <th>Risk level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="correct">haemolytic uraemic syndrome (HUS)</td><td>Never hemolytic uremic in en-GB</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">complement alternative pathway</td><td>Spelling stable across variants</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">eculizumab / ravulizumab</td><td>INN names — do not alter spelling</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">thrombotic microangiopathy (TMA)</td><td>Spelling stable</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">plasma exchange / plasmapheresis</td><td>Spelling stable</td><td><span class="tag tag-low">Low</span></td></tr>
+        <tr><td class="correct">microangiopathic haemolytic anaemia (MAHA)</td><td>Both haem- and anaemia required</td><td><span class="tag tag-high">High</span></td></tr>
+        <tr><td class="correct">renal impairment / renal replacement therapy</td><td>Prefer "renal" over "kidney" in formal contexts</td><td><span class="tag tag-low">Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    Generated for aHUS medical writing review &bull; British English (en-GB) &bull; Save as bookmark for quick reference
+  </footer>
+
+</div>
+
+<script>
+  function countRows() {
+    [1,2,3,4,5].forEach(i => {
+      const t = document.getElementById('table' + i);
+      const visible = t.querySelectorAll('tbody tr:not(.hidden)').length;
+      const total = t.querySelectorAll('tbody tr').length;
+      const el = document.getElementById('count' + i);
+      if (el) el.textContent = visible === total ? total + ' entries' : visible + ' of ' + total + ' entries shown';
+    });
+  }
+
+  function filterTable() {
+    const q = document.getElementById('searchInput').value.toLowerCase().trim();
+    let anyVisible = false;
+    [1,2,3,4,5].forEach(i => {
+      const t = document.getElementById('table' + i);
+      const rows = t.querySelectorAll('tbody tr');
+      rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+        if (!q || text.includes(q)) {
+          row.classList.remove('hidden');
+          anyVisible = true;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+      const section = t.closest('.section');
+      const allHidden = [...t.querySelectorAll('tbody tr')].every(r => r.classList.contains('hidden'));
+      section.style.display = allHidden ? 'none' : '';
+    });
+    document.getElementById('noResult').classList.toggle('hidden', anyVisible || !q);
+    countRows();
+  }
+
+  countRows();
+</script>
+</body>
+</html>
